@@ -1,0 +1,32 @@
+{
+  "name": "arcane-protocol",
+  "version": "1.0.0",
+  "description": "ZK-verified escrow smart-vault for autonomous AI agent transactions",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "node": "hardhat node",
+    "circuit:build": "cd circuits && bash build_circuit.sh",
+    "dashboard:dev": "cd dashboard && npm run dev"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "@typechain/hardhat": "^9.0.0",
+    "@types/chai": "^4.3.0",
+    "@types/node": "^20.10.0",
+    "chai": "^4.3.0",
+    "ethers": "^6.9.0",
+    "hardhat": "^2.19.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.3.0"
+  },
+  "dependencies": {
+    "@openzeppelin/merkle-tree": "^1.0.5",
+    "circomlib": "^2.0.5",
+    "dotenv": "^16.3.0",
+    "snarkjs": "^0.7.0"
+  }
+}

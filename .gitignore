@@ -1,0 +1,22 @@
+node_modules/
+dist/
+cache/
+artifacts/
+typechain-types/
+.env
+coverage/
+coverage.json
+
+# Circom build artifacts
+circuits/build/
+circuits/*.r1cs
+circuits/*.wasm
+circuits/*.sym
+circuits/*.zkey
+circuits/*.wtns
+circuits/*.json
+!circuits/input.json
+
+# Dashboard
+dashboard/.next/
+dashboard/node_modules/
